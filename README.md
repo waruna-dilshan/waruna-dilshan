@@ -8,20 +8,31 @@
 
 ### 👋 About Me
 
-I'm a **Software Engineer & aspiring Cybersecurity Researcher** from Sri Lanka, driven by a simple obsession: understanding how systems work under the hood—and exactly how they break.
-
-I don’t just write code to make things work; I care about **architecture, performance, and resilience**. Whether I'm building scalable enterprise backends, mobile applications, desktop utilities, or tinkering with low-level embedded hardware and network telemetry, I approach every problem from two opposing angles:
-
-- 🛠️ **The Builder:** Focused on clean, layered design, maintainability, and engineering solutions that actually solve real-world problems.
-- 🕵️ **The Breaker:** Thinking like an adversary—analyzing attack surfaces, questioning assumptions, and hunting for the subtle flaws someone else would overlook first.
-
-Beyond building software, I enjoy digging deep into how complex technologies function at a fundamental level—from network protocols and cryptography to memory, logic, and system design. 
-
-My philosophy is simple: **software shouldn't just be functional; it should be secure by design, not patched as an afterthought.**
-
-If it runs on silicon, networks, or code—I want to understand it, build it, break it, and make it stronger.
-
-<a href="https://www.linkedin.com/in/waruna-dilshan-3ba510389"><img src="https://img.shields.io/badge/LinkedIn-Connect-B00000?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<table>
+  <tr>
+    <td width="72%" valign="top">
+      I'm a <b>Software Engineer & aspiring Cybersecurity Researcher</b> from Sri Lanka, driven by a simple obsession: understanding how systems work under the hood—and exactly how they break.
+      <br /><br />
+      I don’t just write code to make things work; I care about <b>architecture, performance, and resilience</b>. Whether I'm building scalable enterprise backends, mobile applications, desktop utilities, or tinkering with low-level embedded hardware and network telemetry, I approach every problem from two opposing angles:
+      <br /><br />
+      • 🛠️ <b>The Builder:</b> Focused on clean, layered design, maintainability, and engineering solutions that actually solve real-world problems.<br />
+      • 🕵️ <b>The Breaker:</b> Thinking like an adversary—analyzing attack surfaces, questioning assumptions, and hunting for the subtle flaws someone else would overlook first.
+      <br /><br />
+      Beyond building software, I enjoy digging deep into how complex technologies function at a fundamental level—from network protocols and cryptography to memory, logic, and system design.
+      <br /><br />
+      My philosophy is simple: <b>software shouldn't just be functional; it should be secure by design, not patched as an afterthought.</b>
+      <br /><br />
+      If it runs on silicon, networks, or code—I want to understand it, build it, break it, and make it stronger.
+      <br /><br />
+      <a href="https://www.linkedin.com/in/waruna-dilshan-3ba510389">
+        <img src="https://img.shields.io/badge/LinkedIn-Connect-B00000?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+      </a>
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="230" alt="Hacker animation" />
+    </td>
+  </tr>
+</table>
 
 <br clear="right" />
 
