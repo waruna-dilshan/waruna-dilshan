@@ -36,35 +36,58 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:FF0000,100:0D0D0D&height=3" width="100%" alt="" />
 
-### 💼 What I Do
+<h3 align="center">💼 What I Do</h3>
+
+<div align="center">
 
 | 💻 Software Engineering | 🌐 Full Stack Development | 🛡️ Security Testing |
-| :--- | :--- | :--- |
+| :---: | :---: | :---: |
 | Clean, layered architecture | Responsive user interfaces | Web application testing |
 | REST API design | Backend services | OWASP Top 10 |
 | Maintainable code | Database design | Secure code practices |
 
+</div>
+
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:FF0000,100:0D0D0D&height=3" width="100%" alt="" />
 
-### 🧰 Tech Arsenal
+<h3 align="center">🧰 Tech Arsenal</h3>
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,php,go,cpp,bash&perline=8" alt="Languages" />
+<p align="center">
+  <b>Languages</b><br/>
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,php,go,cpp,bash&perline=8" alt="Languages" />
+</p>
 
-**Frameworks & Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=spring,hibernate,nodejs,express,react,nextjs,html,css,bootstrap,tailwind&perline=8" alt="Frameworks and frontend" />
+<p align="center">
+  <b>Frameworks & Frontend</b><br/>
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,nodejs,express,react,nextjs,html,css,bootstrap,tailwind&perline=10" alt="Frameworks and frontend" />
+</p>
 
-**Databases**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&perline=8" alt="Databases" />
+<p align="center">
+  <b>Databases</b><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&perline=4" alt="Databases" />
+</p>
 
-**Cloud & DevOps**<br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,nginx,githubactions,linux,git&perline=8" alt="Cloud and DevOps" />
+<p align="center">
+  <b>Cloud & DevOps</b><br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,nginx,githubactions,linux,git&perline=8" alt="Cloud and DevOps" />
+</p>
 
-**Tools & Design**<br/>
-<img src="https://skillicons.dev/icons?i=github,maven,postman,idea,vscode,arduino,figma,ai,ps&perline=8" alt="Tools and design" />
+<p align="center">
+  <b>Tools & Design</b><br/>
+  <img src="https://skillicons.dev/icons?i=github,maven,postman,idea,vscode,arduino,figma,ai,ps&perline=9" alt="Tools and design" />
+</p>
 
-**Security**<br/>
-<img src="https://img.shields.io/badge/Kali%20Linux-161B22?style=flat-square&logo=kalilinux&logoColor=FF3131" alt="Kali Linux" /> <img src="https://img.shields.io/badge/Burp%20Suite-161B22?style=flat-square&logo=burpsuite&logoColor=FF3131" alt="Burp Suite" /> <img src="https://img.shields.io/badge/Nmap-161B22?style=flat-square&logo=gnubash&logoColor=FF3131" alt="Nmap" /> <img src="https://img.shields.io/badge/Wireshark-161B22?style=flat-square&logo=wireshark&logoColor=FF3131" alt="Wireshark" /> <img src="https://img.shields.io/badge/Metasploit-161B22?style=flat-square&logo=metasploit&logoColor=FF3131" alt="Metasploit" /> <img src="https://img.shields.io/badge/OWASP-161B22?style=flat-square&logo=owasp&logoColor=FF3131" alt="OWASP" />
+<p align="center">
+  <b>Security</b><br/>
+  <img src="https://img.shields.io/badge/Kali%20Linux-161B22?style=flat-square&logo=kalilinux&logoColor=FF3131" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-161B22?style=flat-square&logo=burpsuite&logoColor=FF3131" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Nmap-161B22?style=flat-square&logo=gnubash&logoColor=FF3131" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Wireshark-161B22?style=flat-square&logo=wireshark&logoColor=FF3131" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Metasploit-161B22?style=flat-square&logo=metasploit&logoColor=FF3131" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/OWASP-161B22?style=flat-square&logo=owasp&logoColor=FF3131" alt="OWASP" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:FF0000,100:0D0D0D&height=3" width="100%" alt="" />
 
