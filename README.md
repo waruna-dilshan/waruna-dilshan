@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D0D0D,50:8B0000,100:FF0000&height=260&text=Waruna%20Dilshan&fontColor=ffffff&fontSize=60&stroke=FF3131&strokeWidth=1&animation=twinkling&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Penetration%20Tester&descAlignY=72&descSize=18" width="100%" alt="Waruna Dilshan, Software Engineer, Full Stack Developer and Penetration Tester" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1C0808,100:8B0000&height=180&section=header&text=Waruna%20Dilshan&fontColor=FFFFFF&fontSize=56&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%20%C2%B7%20%20FULL%20STACK%20%20%C2%B7%20%20SECURITY&descSize=14&descAlignY=66&descColor=FF3131&animation=fadeIn" width="100%" alt="Waruna Dilshan" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF3131&center=true&vCenter=true&width=600&lines=Software+Engineer;Full+Stack+Developer;Penetration+Tester;Build+it.+Break+it.+Secure+it." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=21&duration=3200&pause=1200&color=FF3131&center=true&vCenter=true&width=750&lines=SOFTWARE+ENGINEER;FULL+STACK+DEVELOPER;PENETRATION+TESTER;BUILD+IT.+BREAK+IT.+SECURE+IT." alt="Typing animation" />
 </p>
 
 ### 👋 About Me
