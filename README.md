@@ -4,8 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF3131&center=true&vCenter=true&width=600&lines=Software+Engineer;Full+Stack+Developer;Penetration+Tester;Build+it.+Break+it.+Secure+it." alt="Typing animation" />
 </p>
 
-<img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="220" alt="Hacker animation" />
-
 ### 👋 About Me
 
 <table>
