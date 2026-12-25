@@ -8,6 +8,9 @@
 
 <table>
   <tr>
+    <td width="28%" align="center" valign="middle">
+      <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="230" alt="Hacker animation" />
+    </td>
     <td width="72%" valign="top">
       I'm a <b>Software Engineer & aspiring Cybersecurity Researcher</b> from Sri Lanka, driven by a simple obsession: understanding how systems work under the hood—and exactly how they break.
       <br /><br />
@@ -25,9 +28,6 @@
       <a href="https://www.linkedin.com/in/waruna-dilshan-3ba510389">
         <img src="https://img.shields.io/badge/LinkedIn-Connect-B00000?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
       </a>
-    </td>
-    <td width="28%" align="center" valign="middle">
-      <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="230" alt="Hacker animation" />
     </td>
   </tr>
 </table>
