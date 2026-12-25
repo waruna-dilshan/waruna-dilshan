@@ -94,23 +94,18 @@
 <h3 align="center">📊 GitHub Activity</h3>
 
 <p align="center">
-  <!-- GitHub Trophies (Dark/Radical Theme) -->
-  <img src="https://github-profile-trophy.vercel.app/?username=waruna-dilshan&theme=radical&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" />
+  <!-- Full-Width Profile Details & Contribution Graph (100% Working) -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=waruna-dilshan&theme=radical" width="100%" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <!-- Full-Width Animated Contribution Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=waruna-dilshan&bg_color=0D1117&color=FF3131&line=FF3131&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</p>
-
-<p align="center">
-  <!-- Side-by-Side Stats & Languages -->
+  <!-- Side-by-Side Stats & Top Languages (100% Working) -->
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=waruna-dilshan&theme=radical" width="49%" alt="GitHub stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=waruna-dilshan&theme=radical" width="49%" alt="Repositories per language" />
 </p>
 
 <p align="center">
-  <!-- Clean Dark + Red Streak Card (border අයින් කරලා) -->
+  <!-- Clean Dark + Red Streak Card -->
   <img src="https://streak-stats.demolab.com?user=waruna-dilshan&theme=dark&hide_border=true&ring=FF3131&fire=FF3131&currStreakLabel=FF3131&background=0D1117" width="68%" alt="Contribution streak" />
 </p>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:D00000&height=100&section=footer" width="100%" alt="" />
